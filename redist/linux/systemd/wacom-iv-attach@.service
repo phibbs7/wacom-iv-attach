@@ -1,0 +1,25 @@
+# SPDX-License-Identifier: 
+
+[Unit]
+Description=Wacom Protocol IV user space driver for %I
+
+[Service]
+Type=notify
+NotifyAccess=exec
+ExecStart=/usr/bin/wacom-iv-attach %I
+User=wacom-iv-attach
+Group=uinput
+LockPersonality=yes
+MemoryDenyWriteExecute=yes
+NoNewPrivileges=yes
+ProtectClock=yes
+ProtectHostname=yes
+ProtectKernelLogs=yes
+ProtectSystem=strict
+RestrictRealtime=yes
+RestrictSUIDSGID=yes
+SystemCallArchitectures=native
+
+[Install]
+WantedBy=multi-user.target
+

@@ -1,0 +1,5 @@
+wacom-iv-attach (1.0.0-1) bookworm; urgency=low
+
+  * Initial package.
+
+ -- Patrick Hibbs <30446633+phibbs7@users.noreply.github.com>  Sun, 22 Mar 2026 08:49:19 -0500

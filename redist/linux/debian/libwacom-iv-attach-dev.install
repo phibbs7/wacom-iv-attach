@@ -1,0 +1,4 @@
+usr/include/wacom-iv-attach/wacom_iv_attach*.h usr/include/wacom-iv-attach/
+usr/lib/${DEB_TARGET_MULTIARCH}/libwacom-iv-attach.so usr/lib/${DEB_TARGET_MULTIARCH}/
+documentation/LICENSE usr/share/doc/libwacom-iv-attach-dev/
+

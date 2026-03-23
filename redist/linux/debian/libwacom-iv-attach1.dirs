@@ -1,0 +1,3 @@
+usr/lib/${DEB_TARGET_MULTIARCH}
+usr/share/doc/libwacom-iv-attach1
+

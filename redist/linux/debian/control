@@ -1,0 +1,44 @@
+Source: wacom-iv-attach
+Section: misc
+Priority: optional
+Homepage: https://github.com/phibbs7/wacom-iv-attach
+Standards-Version: 3.9.2
+X-DH-Compat: 13
+Build-Depends: libevdev-dev, libsystemd-dev, gcc (>= 14.2), pkgconf, cmake, debhelper (>= 13)
+Maintainer: Patrick Hibbs <30446633+phibbs7@users.noreply.github.com>
+Uploaders: Patrick Hibbs <30446633+phibbs7@users.noreply.github.com>
+
+Package: libwacom-iv-attach1
+Depends: coreutils (>= 9.7), adduser (>= 3.11), ${shlibs:Depends}, ${misc:Depends}
+Architecture: any
+Multi-Arch: same
+Description: User mode driver for tablets that implement the Wacom IV protocol.
+ This package contains the shared library for wacom-iv-attach.
+ .
+
+Package: libwacom-iv-attach-dev
+Depends: ${misc:Depends}
+Architecture: any
+Multi-Arch: no
+Description: User mode driver for tablets that implement the Wacom IV protocol.
+ This package contains the development files for wacom-iv-attach.
+ .
+
+Package: wacom-iv-attach
+Depends: coreutils (>= 9.7), adduser (>= 3.11), ${shlibs:Depends}, ${misc:Depends}
+Architecture: any
+Multi-Arch: no
+Description: User mode driver for tablets that implement the Wacom IV protocol.
+ This package contains wacom-iv-attach. Which is a user mode driver that allows
+ digitizer tablets that implement the Wacom IV communications protocol
+ to be used with installed applications.
+ .
+
+Package: wacom-iv-attach-systemd
+Depends: wacom-iv-attach, ${misc:Depends}
+Architecture: all
+Multi-Arch: foreign
+Description: Systemd configuration package for wacom-iv-attach.
+ This package contains the systemd unit files for wacom-iv-attach.
+ .
+

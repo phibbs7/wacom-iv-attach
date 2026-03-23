@@ -1,0 +1,67 @@
+.\" Manpage for wacom_iv_attach.
+.\" Contact 30446633+phibbs7@users.noreply.github.com to correct errors or typos.
+.TH wacom_iv_attach 8 "22 Mar 2026" "wacom_iv_attach 1.0.0" "wacom_iv_attach"
+.SH NAME
+wacom_iv_attach \- A user mode driver for digitizer tablets that implement the Wacom IV protocol.
+.SH SYNOPSIS
+wacom_iv_attach <command argument> [optional arguments]
+.SH DESCRIPTION
+ A user mode driver for digitizer tablets that implement the Wacom IV communications protocol.
+ Structured to allow reuse in many OS environments.
+
+.SH Supported devices
+ Wacom ArtPad II
+ Wacom Cintiq
+ Wacom Cintiq II
+ Wacom Digitizer II
+ Wacom Graphire
+ Wacom Penpartner
+
+.SH Running the driver
+
+ Under Debian:
+    0) Figure out what serial port / character device your tablet is on. E.x. `/dev/ttyS0`
+
+    1) Turn on the tablet.
+
+    2) Enable the systemd unit with that port name. E.x. `systemctl enable --now wacom-iv-attach@ttyS0.service`
+
+    3) Use the tablet with any application that supports evdev input devices. (GIMP, Krita, etc.)
+
+.SH OPTIONS
+The currently recognized command arguments are:
+.TP
+.BR -v
+Outputs the version number of the program.
+
+.BR -d{0-6}
+Enables output for the given log level and below on stderr.
+
+The log levels are
+    0 - Errors
+    1 - Messages (Default)
+    2 - Warnings
+    3 - Information
+    4 - Packet debugging. (Lots of output, don't enable unless you know the Wacom IV protocol's byte codes.)
+    5 - Debugging. (Lots of output. Lock debugging, tracing, etc.)
+
+.BR </path/to/port>
+Path to the character device / serial port to use. E.x. /dev/ttyS0, /dev/ttyUSB0, etc.
+
+This port must be readable / writable by the user running wacom-iv-attach.
+
+.SH Known Issues
+
+ Tilt data is not reported for supported devices.
+    (Note: Tilt data is only supported on device models that support Wacom IVe and have ROM version 1.4 or later.)
+
+ Menu strip button status is not reported for supported devices.
+
+.SH BUGS
+What are those? :)
+
+If any bugs are found please contact the author.
+
+.SH AUTHOR
+Patrick Hibbs (30446633+phibbs7@users.noreply.github.com)
+

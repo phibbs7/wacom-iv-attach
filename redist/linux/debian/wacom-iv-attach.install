@@ -1,0 +1,6 @@
+usr/bin/wacom-iv-attach usr/bin/
+usr/lib/udev/rules.d/*.rules usr/lib/udev/rules.d/
+etc/modules-load.d/*.conf etc/modules-load.d/
+usr/share/doc/wacom-iv-attach/LICENSE usr/share/doc/wacom-iv-attach/
+usr/share/doc/wacom-iv-attach/README.md usr/share/doc/wacom-iv-attach/
+usr/share/man/man8/wacom-iv-attach.8 usr/share/man/man8/

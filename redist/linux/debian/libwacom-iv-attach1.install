@@ -1,0 +1,3 @@
+usr/lib/${DEB_TARGET_MULTIARCH}/libwacom-iv-attach.so.1* usr/lib/${DEB_TARGET_MULTIARCH}/
+documentation/LICENSE usr/share/doc/libwacom-iv-attach1/
+

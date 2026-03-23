@@ -1,0 +1,2 @@
+usr/lib/systemd/system/wacom-iv-attach@.* usr/lib/systemd/system/
+documentation/LICENSE usr/share/doc/wacom-iv-attach-systemd/

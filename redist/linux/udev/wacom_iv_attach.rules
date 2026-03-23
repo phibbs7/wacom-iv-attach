@@ -1,0 +1,6 @@
+# wacom_iv_attach.rules
+# Enable R/W access to /dev/uinput by the "uinput" group.
+# The user that runs wacom_iv_attach must be a member of the uinput group.
+#
+SUBSYSTEM=="misc", KERNEL=="uinput", GROUP="uinput", MODE="0660"
+
