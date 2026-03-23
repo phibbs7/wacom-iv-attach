@@ -5,30 +5,30 @@
 
 # Supported devices
 
- Wacom ArtPad II
- Wacom Cintiq
- Wacom Cintiq II
- Wacom Digitizer II
- Wacom Graphire
- Wacom Penpartner
+ - Wacom ArtPad II
+ - Wacom Cintiq
+ - Wacom Cintiq II
+ - Wacom Digitizer II
+ - Wacom Graphire
+ - Wacom Penpartner
 
 # Supported OSes
 
- Debian / Ubuntu / Linux in general.
- Other POSIX systems _may_ work, if they support evdev.
+ - Debian / Ubuntu / Linux in general.
+ - Other POSIX systems _may_ work, if they support evdev.
 
 # Known Issues
 
- Tilt data is not reported for supported devices.
+ - Tilt data is not reported for supported devices.
     (Note: Tilt data is only supported on device models that support Wacom IVe and have ROM version 1.4 or later.)
 
- Menu strip button status is not reported for supported devices.
+ - Menu strip button status is not reported for supported devices.
 
 # Dependencies
 
- Under Debian:
-    Required: build-essential cmake libevdev-dev
-    Optional: libsystemd-dev (Needed for systemd notify support, can be disabled by setting `-DSYSTEMD_SUPPORT=FALSE` when calling CMake.)
+ - Under Debian:
+    - Required: build-essential cmake libevdev-dev
+    - Optional: libsystemd-dev (Needed for systemd notify support, can be disabled by setting `-DSYSTEMD_SUPPORT=FALSE` when calling CMake.)
 
 # Building the binary package
 
@@ -72,13 +72,13 @@
 # Running the driver
 
  Under Debian:
-    0) Figure out what serial port / character device your tablet is on. E.x. `/dev/ttyS0`
+ 0) Figure out what serial port / character device your tablet is on. E.x. `/dev/ttyS0`
 
-    1) Turn on the tablet.
+ 1) Turn on the tablet.
+    
+ 2) Enable the systemd unit with that port name. E.x. `systemctl enable --now wacom-iv-attach@ttyS0.service`
 
-    2) Enable the systemd unit with that port name. E.x. `systemctl enable --now wacom-iv-attach@ttyS0.service`
-
-    3) Use the tablet with any application that supports evdev input devices. (GIMP, Krita, etc.)
+ 3) Use the tablet with any application that supports evdev input devices. (GIMP, Krita, etc.)
 
 # Porting the driver
 
@@ -103,7 +103,7 @@
  Thanks to those who have worked tirelessly over the years
  to keep these old tablets running!
 
- Wacom protocol 4 serial tablet driver
+ ```Wacom protocol 4 serial tablet driver
 
  Copyright 2014      Hans de Goede <hdegoede@redhat.com>
  Copyright 2011-2012 Julian Squires <julian@cipht.net>
@@ -121,6 +121,7 @@
     Frederic Lepied, France. <Lepied@XFree86.org> and
     Ping Cheng, Wacom. <pingc@wacom.com>;
   - and xf86wacom.c (a presumably ancient version of the linuxwacom code),
-    by Frederic Lepied and Raph Levien <raph@gtk.org>.
+    by Frederic Lepied and Raph Levien <raph@gtk.org>.```
+
 
 
